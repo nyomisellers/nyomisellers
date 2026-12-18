@@ -12,7 +12,7 @@ I build lightweight Windows & Linux helper utilities, PowerShell (`.ps1`) and Ba
 | **[VMware-Converter-Helper](https://github.com/nyomisellers/VMware-vCenter-Converter)** | VMware vCenter Converter | Pre-migration OS readiness, VSS checks, and post-P2V cleanup | [![Release](https://shields.io)](https://github.com/nyomisellers/VMware-vCenter-Converter/releases) |
 | **[Clonezilla-Rescuezilla-Helper](https://github.com/nyomisellers/Clonezilla-Rescuezilla)** | Clonezilla & Rescuezilla | Disk imaging prep, partition checks, and Windows deployment helpers | [![Release](https://shields.io)](https://github.com/nyomisellers/Clonezilla-Rescuezilla/releases) |
 | **[BackupChain-Helper](https://github.com/nyomisellers/BackupChain-Tools)** | BackupChain | Hyper-V/Windows Server pre-backup verification and log reporting | [![Release](https://shields.io)](https://github.com/nyomisellers/BackupChain-Tools/releases) |
-| **[WinRAR-Archive-Fix-Helper](https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper)** | WinRAR | Extraction hang fixes, `Rar$*` temp folder cleanup, and `MAX_PATH` handling | [![Release](https://shields.io)](https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper/releases) |
+| **[WinRAR-Archive-Fix-Helper](https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1)** | WinRAR | Extraction hang fixes, `Rar$*` temp folder cleanup, and `MAX_PATH` handling | [![Release](https://shields.io)](https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1/releases) |
 
 ## ⚙️ Tech Stack & Focus
 * **OS & Platforms:** Windows 10/11, Windows Server (2016–2022), Linux, Proxmox VE, VMware ESXi, Hyper-V
